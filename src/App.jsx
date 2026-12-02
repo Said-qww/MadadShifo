@@ -6,6 +6,7 @@ import Home from './pages/Home'
 import Contactus from './pages/Contactus.jsx'
 import Tariffs from './pages/Tariffs.jsx'
 import Header from "./companents/Header.jsx"
+import Footer from "./companents/Footer.jsx"
 
 function App() {
   return (
@@ -15,8 +16,9 @@ function App() {
         <Routes>
           <Route path='/' element={<Home />} />
           <Route path='/Xizmatlar' element={<Tariffs />} />
-          <Route path='/Shifokorlar' element={<Contactus />} />
+          <Route path='/Contact' element={<Contactus />} />
         </Routes>
+        <Footer />
       </BrowserRouter>
     </>
   )
