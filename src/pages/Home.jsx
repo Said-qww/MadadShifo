@@ -20,28 +20,27 @@ const Home = () => {
     <div className='pt-16 md:pt-24 overflow-x-hidden'>
 <div
   style={{ backgroundImage: `url(${yurakcha})` }}
-  className="flex flex-col justify-center items-start min-h-[450px] md:min-h-[520px] px-6 py-12 sm:px-12 md:p-20 w-full bg-cover bg-center bg-no-repeat"
+  className="flex flex-col justify-center items-start h-[280px] sm:h-[380px] md:h-[450px] lg:h-[520px] px-5 sm:px-10 md:px-16 lg:p-20 w-full bg-cover bg-center bg-no-repeat"
 >
-  <p className="border rounded-2xl text-xs sm:text-sm md:text-base text-red-600 transition bg-white hover:bg-red-700 hover:border-red-600 hover:text-white inline-block py-1 px-3">
-    Sizning sog`lig`ingiz - bizning g`amxorligimiz
+  <p className="border rounded-2xl text-red-600 transition bg-white hover:bg-red-700 hover:border-red-600 hover:text-white inline-block text-[10px] sm:text-xs md:text-sm lg:text-base py-1 px-2.5 sm:px-3">
+    Sizning sog'lig'ingiz - bizning g'amxo'rligimiz
   </p>
 
-  <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl max-w-full lg:max-w-3xl mt-6 md:mt-10 font-semibold text-red-700 selection:bg-red-800 transition selection:text-white leading-tight">
-    Madad Shifo - sog`lom{" "}
-    <span className="text-red-600">hayot</span> sari{" "}
+  <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-7xl max-w-[260px] sm:max-w-md md:max-w-xl lg:max-w-3xl mt-4 sm:mt-6 md:mt-8 lg:mt-10 font-semibold text-red-700 selection:bg-red-800 transition selection:text-white leading-tight">
+    Madad Shifo - sog'lom{' '}
+    <span className="text-red-600">hayot</span> sari{' '}
     <span className="text-red-600">bir qadam!</span>
   </h1>
 
   <Link
     to="xizmatlar"
-    className="mt-8 md:mt-10 inline-flex items-center justify-between bg-red-600 text-white rounded-xl w-36 sm:w-40 p-3 text-sm sm:text-base transition-all duration-300 hover:bg-red-800 group"
+    className="group bg-red-600 mt-4 sm:mt-6 md:mt-8 lg:mt-10 text-white rounded-xl px-4 py-2 sm:px-6 sm:py-3 transition-all duration-300 hover:bg-red-800 inline-flex items-center gap-3 sm:gap-4 hover:gap-6 text-xs sm:text-sm lg:text-base font-medium"
   >
     <span>Xizmatlar</span>
-    <span className="transition-transform duration-300 group-hover:translate-x-2">
-      ➜
-    </span>
+    <span className="transition-transform duration-300">➜</span>
   </Link>
 </div>
+
 
 
 
