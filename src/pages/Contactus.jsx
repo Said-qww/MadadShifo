@@ -53,7 +53,7 @@ const Contactus = () => {
               </svg>
             </div>
             <h1 className='font-bold text-2xl'>Bizga yozing</h1>
-            <p className='text-gray-600'>Telegramdan bizga moroja qiling</p>
+            <p className='text-gray-600'>Telegramdan bizga morojaat qiling</p>
           </div>
         </div>
 

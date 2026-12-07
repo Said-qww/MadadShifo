@@ -119,21 +119,6 @@ const Tariffs = () => {
 </div>
 
 
-                      <div className="flex flex-col items-center text-center p-6 shadow-md transition-all hover:shadow-xl border border-gray-100 hover:border-red-300 w-full max-w-sm min-h-[260px] rounded-2xl bg-white cursor-pointer">
-  <svg xmlns="http://w3.org" viewBox="0 0 100 100" width="80" height="80">
-    <circle cx="50" cy="50" r="45" fill="#FEF2F2" />
-    <g fill="none" stroke="#DC2626" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M 28 65 L 72 65" strokeWidth="6.5" />
-      <path d="M 37 57 C 37 45, 41 38, 41 38" />
-      <path d="M 52 57 C 52 42, 59 25, 59 18" />
-      <path d="M 66 57 C 66 48, 70 42, 70 42" />
-    </g>
-  </svg>
-  <h1 className="font-bold text-xl sm:text-2xl text-slate-800 mt-4">Dermatologiya</h1>
-  <p className="text-gray-500 pt-2 text-sm sm:text-base">Teri kasalliklari, allergiya va kosmetologik xizmatlar.</p>
-</div>
-
-
          <div className="flex flex-col items-center text-center p-6 shadow-md transition-all hover:shadow-xl border border-gray-100 hover:border-red-300 w-full max-w-sm min-h-[260px] rounded-2xl bg-white cursor-pointer">
   <svg xmlns="http://w3.org" viewBox="0 0 100 100" width="80" height="80">
     <circle cx="50" cy="50" r="40" fill="#FEF2F2" />
