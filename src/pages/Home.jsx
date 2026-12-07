@@ -18,9 +18,10 @@ import Logo from '../assets/Logo.png'
 const Home = () => {
   return (
     <div className='pt-16 md:pt-24 overflow-x-hidden'>
+
 <div
   style={{ backgroundImage: `url(${yurakcha})` }}
-  className="flex flex-col justify-center items-start h-[280px] sm:h-[380px] md:h-[450px] lg:h-[520px] px-5 sm:px-10 md:px-16 lg:p-20 w-full bg-cover bg-center bg-no-repeat"
+  className="flex flex-col justify-center items-start h-[280px] sm:h-[380px] md:h-[450px] lg:h-[520px] px-5 sm:px-10 md:px-16 lg:p-20 w-full bg-contain sm:bg-cover bg-center bg-no-repeat"
 >
   <p className="border rounded-2xl text-red-600 transition bg-white hover:bg-red-700 hover:border-red-600 hover:text-white inline-block text-[10px] sm:text-xs md:text-sm lg:text-base py-1 px-2.5 sm:px-3">
     Sizning sog'lig'ingiz - bizning g'amxo'rligimiz
@@ -40,6 +41,7 @@ const Home = () => {
     <span className="transition-transform duration-300">➜</span>
   </Link>
 </div>
+
 
 
 
