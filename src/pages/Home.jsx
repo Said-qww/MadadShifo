@@ -18,19 +18,31 @@ import Logo from '../assets/Logo.png'
 const Home = () => {
   return (
     <div className='pt-16 md:pt-24 overflow-x-hidden'>
-      <div style={{ backgroundImage: `url(${yurakcha})`}} className="justify-start h-130 p-20 w-full bg-cover bg-center bg-no-repeat">
-    <p className='border rounded-2xl text-red-600 transition bg-white hover:bg-red-700 hover:border-red-600 hover:text-white inline p-1 px-2'>
-        Sizning sog`lig`ingiz - bizning g`amxorligimiz
-    </p>
-    <h1 className='text-7xl w-200 mt-10 font-semibold text-red-700 selection:bg-red-800 transition selection:text-white'>
-        Madad Shifo - sog`lom <p className='inline text-red-600'> hayot </p>sari <p className='text-red-600 inline'>bir qadam!</p>
-    </h1>
-    <button className='bg-red-600 mt-10 text-white rounded-xl w-40 transition hover:bg-red-800 justify-start text-start'>
-        <Link to="xizmatlar" className='inline-flex w-full text-start gap-5 p-3 align-middle hover:gap-10 transition-[1.5s] justify-start'>
-            Xizmatlar <p>➜</p>
-        </Link>
-    </button>
+<div
+  style={{ backgroundImage: `url(${yurakcha})` }}
+  className="flex flex-col justify-center items-start min-h-[450px] md:min-h-[520px] px-6 py-12 sm:px-12 md:p-20 w-full bg-cover bg-center bg-no-repeat"
+>
+  <p className="border rounded-2xl text-xs sm:text-sm md:text-base text-red-600 transition bg-white hover:bg-red-700 hover:border-red-600 hover:text-white inline-block py-1 px-3">
+    Sizning sog`lig`ingiz - bizning g`amxorligimiz
+  </p>
+
+  <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl max-w-full lg:max-w-3xl mt-6 md:mt-10 font-semibold text-red-700 selection:bg-red-800 transition selection:text-white leading-tight">
+    Madad Shifo - sog`lom{" "}
+    <span className="text-red-600">hayot</span> sari{" "}
+    <span className="text-red-600">bir qadam!</span>
+  </h1>
+
+  <Link
+    to="xizmatlar"
+    className="mt-8 md:mt-10 inline-flex items-center justify-between bg-red-600 text-white rounded-xl w-36 sm:w-40 p-3 text-sm sm:text-base transition-all duration-300 hover:bg-red-800 group"
+  >
+    <span>Xizmatlar</span>
+    <span className="transition-transform duration-300 group-hover:translate-x-2">
+      ➜
+    </span>
+  </Link>
 </div>
+
 
 
 <div className='p-5 md:p-10'>
