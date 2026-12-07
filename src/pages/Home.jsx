@@ -20,34 +20,36 @@ const Home = () => {
     <div className='pt-16 md:pt-24 overflow-x-hidden'>
 
 
-<div
+<section
   style={{ backgroundImage: `url(${yurakcha})` }}
-  className="relative flex flex-col justify-center items-start h-[280px] sm:h-[380px] md:h-[450px] lg:h-[520px] px-5 sm:px-10 md:px-16 lg:p-20 w-full bg-cover bg-[position:85%_center] sm:bg-center bg-no-repeat overflow-hidden"
+  className="relative flex items-center w-full h-[280px] sm:h-[380px] md:h-[450px] lg:h-[520px] px-5 sm:px-10 md:px-16 lg:px-20 bg-cover bg-[85%_center] sm:bg-center bg-no-repeat overflow-hidden"
 >
-  <div className="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent" />
+  <div className="absolute" />
 
-  <div className="relative z-10">
-    <p className="border border-red-200 rounded-full text-red-600 bg-white/90 shadow-sm inline-block text-[10px] sm:text-xs md:text-sm lg:text-base py-2 px-4 font-medium">
+  <div className="relative z-10 flex flex-col items-start">
+    <p className="inline-flex items-center gap-2 py-2 px-4 text-[10px] sm:text-xs md:text-sm hover:bg-red-800 hover:text-white transition lg:text-base font-medium text-red-700 bg-red-50/90 backdrop-blur-sm border border-red-200/80 rounded-full">
+      <span className="w-1.5 h-1.5 rounded-full bg-red-600" />
       Sizning sog'lig'ingiz - bizning g'amxo'rligimiz
     </p>
 
-    <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-7xl max-w-[260px] sm:max-w-md md:max-w-xl lg:max-w-3xl mt-4 sm:mt-6 md:mt-8 lg:mt-10 font-bold text-red-700 leading-tight">
-      Madad Shifo - sog'lom{' '}
+    <h1 className="max-w-[260px] sm:max-w-md md:max-w-xl lg:max-w-3xl mt-4 sm:mt-6 md:mt-8 lg:mt-10 text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-bold text-red-500 leading-tight">
+      Madad Shifo — sog'lom{' '}
       <span className="text-red-600">hayot</span> sari{' '}
       <span className="text-red-600">bir qadam!</span>
     </h1>
 
     <Link
       to="xizmatlar"
-      className="group bg-red-600 mt-4 sm:mt-6 md:mt-8 lg:mt-10 text-white rounded-xl px-4 py-2 sm:px-6 sm:py-3 transition-all duration-300 hover:bg-red-800 hover:shadow-lg hover:shadow-red-600/30 hover:-translate-y-1 inline-flex items-center gap-3 sm:gap-4 text-xs sm:text-sm lg:text-base font-semibold"
+      className="inline-flex items-center gap-3 sm:gap-4 mt-4 sm:mt-6 md:mt-8 lg:mt-10 px-4 py-2 sm:px-6 sm:py-3 text-xs sm:text-sm lg:text-base font-semibold text-white bg-gradient-to-r from-red-600 to-red-600 rounded-2xl shadow-md shadow-red-600/20 transition-all duration-200 hover:from-red-700 hover:to-rose-700"
     >
       <span>Xizmatlar</span>
-      <span className="transition-transform duration-300 group-hover:translate-x-1">
+      <span className="transition-transform duration-200 group-hover:translate-x-1">
         ➜
       </span>
     </Link>
   </div>
-</div>
+</section>
+
 
 
 
